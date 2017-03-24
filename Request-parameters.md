@@ -38,7 +38,7 @@ POST to https://stepik.org/api/sections
 ```
 Date is in iso 8601 format
 
-# Adding lesson
+## Adding lesson:
 POST to https://stepik.org/api/lessons
 ```
 {
