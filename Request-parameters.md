@@ -2,7 +2,7 @@
 This wiki describes POST parameters to work with stepic REST API.
 
 ## Adding module:
-POST to https://stepik.org/api/sections
+### POST to https://stepik.org/api/sections
 ```
 {
   "section": {
@@ -39,7 +39,7 @@ POST to https://stepik.org/api/sections
 Date is in iso 8601 format
 
 ## Adding lesson:
-POST to https://stepik.org/api/lessons
+### POST to https://stepik.org/api/lessons
 ```
 {
   "lesson": {
@@ -75,7 +75,72 @@ POST to https://stepik.org/api/lessons
   }
 }
 ```
-POST to https://stepik.org/api/step-sources
+After that request we will get response
+```
+{
+  "meta": {
+    "page": 1,
+    "has_next": false,
+    "has_previous": false
+  },
+  "lessons": [
+    {
+      "id": 43464,
+      "steps": [],
+      "actions": {
+        "clone_lesson": "/lesson/xdsads%D1%8B%D0%B2%D1%8B%D0%B2%D1%84-43464/clone/",
+        "edit_permissions": "/lesson/xdsads%D1%8B%D0%B2%D1%8B%D0%B2%D1%84-43464/permissions/",
+        "attachments": "/lesson/xdsads%D1%8B%D0%B2%D1%8B%D0%B2%D1%84-43464/attachments/",
+        "delete_lesson": "#",
+        "view_all_submissions": "#",
+        "edit_lesson": "#",
+        "view_statistics": "/lesson/xdsads%D1%8B%D0%B2%D1%8B%D0%B2%D1%84-43464/stats/"
+      },
+      "tags": [],
+      "required_tags": [],
+      "playlists": [],
+      "is_prime": false,
+      "progress": "76-43464",
+      "subscriptions": [
+        "31-76-43464",
+        "30-76-43464"
+      ],
+      "viewed_by": 0,
+      "passed_by": 0,
+      "dependencies": [],
+      "followers": [],
+      "time_to_complete": 0,
+      "cover_url": null,
+      "is_comments_enabled": true,
+      "owner": 169909,
+      "language": "ru",
+      "is_featured": false,
+      "is_public": false,
+      "title": "xdsads\u044b\u0432\u044b\u0432\u0444",
+      "slug": "xdsads\u044b\u0432\u044b\u0432\u0444-43464",
+      "create_date": "2017-03-24T14:30:52.877Z",
+      "update_date": "2017-03-24T14:30:52.877Z",
+      "learners_group": 180840,
+      "testers_group": 180841,
+      "moderators_group": 180842,
+      "teachers_group": 180839,
+      "admins_group": 180843,
+      "discussions_count": 0,
+      "discussion_proxy": "76-43464-1",
+      "discussion_threads": [
+        "76-43464-1"
+      ],
+      "epic_count": 0,
+      "abuse_count": 0,
+      "vote": "76-43464",
+      "lti_consumer_key": "",
+      "lti_secret_key": ""
+    }
+  ]
+}
+```
+From this response we will get lesson number that will be used in next requests
+### POST to https://stepik.org/api/step-sources
 ```
 {
   "stepSource": {
@@ -104,7 +169,7 @@ POST to https://stepik.org/api/step-sources
   }
 }
 ```
-POST to https://stepik.org/api/units
+### POST to https://stepik.org/api/units
 ```
 {
   "unit": {
