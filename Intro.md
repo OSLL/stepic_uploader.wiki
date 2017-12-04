@@ -14,7 +14,7 @@ https://github.com/StepicOrg/Stepik-API/blob/master/examples/download_stepik_cou
 
 Полностью весь курс:
  
-https://github.com/OSLL/stepic_uploader/blob/step_loader/import_course_from_folder.py
+https://github.com/OSLL/stepic_uploader/blob/step_loader/import_all_course_from_folder.py
 
 В скрипте нужно прописать: client_id = 'FIXME', client_secret = 'FIXME'
 
