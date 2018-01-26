@@ -1,7 +1,5 @@
 ### Термины Stepik
-course - курс
-section - модуль
-lesson - урок
+course - курс, section - модуль, lesson - урок
 
 
 ### Client_id, client_secret
