@@ -1,3 +1,9 @@
+### Термины Stepik
+course - курс
+section - модуль
+lesson - урок
+
+
 ### Client_id, client_secret
 
 Get your keys at https://stepik.org/oauth2/applications/
@@ -9,7 +15,7 @@ https://github.com/StepicOrg/Stepik-API/blob/master/examples/download_stepik_cou
 вызов: python download_stepik_course.py ID, где ID - это ID курса
 Примечание. Альтернативные степы не скачиваются.
 
-### Закачивание курса на Stepik
+### Загрузка курса на Stepik
 1) Перезапись существующего курса:
 
 Полностью весь курс:
