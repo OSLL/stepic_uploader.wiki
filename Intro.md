@@ -8,10 +8,17 @@ Get your keys at https://stepik.org/oauth2/applications/
 (client type = confidential, authorization grant type = client credentials)
 
 ### Скачивание курса со Stepik
+1 вариант. Скачивание без альтернативных степов:
+
 https://github.com/StepicOrg/Stepik-API/blob/master/examples/download_stepik_course.py
+
+2 вариант. Скачивание с альтернативными степами:
+
+https://github.com/OSLL/stepic_uploader/blob/master/download_stepik_course_with_step_variations.py
+
 В скрипте нужно прописать: client_id = 'FIXME', client_secret = 'FIXME'
-вызов: python download_stepik_course.py ID, где ID - это ID курса
-Примечание. Альтернативные степы не скачиваются.
+
+Вызов: python download_stepik_course.py ID, где ID - это ID курса
 
 ### Загрузка курса на Stepik
 1) Перезапись существующего курса:
